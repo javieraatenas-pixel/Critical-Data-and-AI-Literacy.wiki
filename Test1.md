@@ -1,10 +1,10 @@
 ```mermaid
-flowchart TB
+flowchart TD
 
 %% ================================
 %% LEVEL 1 — FOUNDATION (PASTEL PINK)
 %% ================================
-subgraph L1C["Level 1 — Foundation Certification"]
+subgraph L1C["Level 1 — Foundation"]
 direction TB
 
 L1([Foundation Level])
@@ -25,7 +25,7 @@ end
 %% ================================
 %% LEVEL 2 — INTERMEDIATE (PASTEL BLUE)
 %% ================================
-subgraph L2C["Level 2 — Evaluation Certification"]
+subgraph L2C["Level 2 — Evaluation"]
 direction TB
 
 L2([Intermediate Level])
@@ -47,7 +47,7 @@ end
 %% ================================
 %% LEVEL 3 — ADVANCED (PASTEL GREEN)
 %% ================================
-subgraph L3C["Level 3 — Assurance Authorisation"]
+subgraph L3C["Level 3 — Assurance"]
 direction TB
 
 L3([Advanced Level])
