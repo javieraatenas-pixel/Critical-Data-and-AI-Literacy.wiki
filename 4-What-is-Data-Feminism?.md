@@ -12,6 +12,33 @@ Rather than simply asking whether data is accurate, data feminism asks:
 * Who benefits from data-driven decisions?
 * Whose knowledge counts?
 
+```mermaid
+journey
+    title Data Feminism Process
+
+    section Power Awareness
+      Examine Power ★★★★★: 5: Data_Work
+      Challenge Bias ★★★★: 4: Data_Work
+      Intersectionality ★★★★: 4: Data_Work
+
+    section Data Practice
+      Collect Data ★★★: 3: Data_Work
+      Analyze Data ★★★: 3: Data_Work
+      Interpret Findings ★★★★: 4: Data_Work
+
+    section Engagement
+      Community Engagement ★★★★★: 5: Community
+      Contextual Knowledge ★★★★★: 5: Community
+
+    section Ethics
+      Ethical Reflection ★★★★★: 5: Practitioner
+      Transparency ★★★★: 4: Practitioner
+
+    section Impact
+      Communicate Results ★★★★: 4: Public
+      Advocate for Justice ★★★★★: 5: Public
+      Social Change ★★★★★: 5: Society
+```
 
 ## The Seven Principles of Data Feminism
 
