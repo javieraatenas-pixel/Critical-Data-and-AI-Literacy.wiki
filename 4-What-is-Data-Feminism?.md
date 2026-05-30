@@ -12,61 +12,26 @@ Rather than simply asking whether data is accurate, data feminism asks:
 * Who benefits from data-driven decisions?
 * Whose knowledge counts?
 
-## Key Principles of Data Feminism
 
-### 1. Examining Power
+## The Seven Principles of Data Feminism
 
-Data feminism places power at the centre of analysis. Data is never collected in a vacuum; it is produced within social systems shaped by political, economic, and cultural forces.
+Data feminism offers a way of thinking about data that is deeply grounded in questions of **power, justice, and lived experience**. Rather than treating data as neutral or purely technical, it invites us to engage critically with how data is produced, interpreted, and used in the world.
 
-For example:
+At its foundation is the principle to **examine power**. This means recognising that data systems are never created in isolation—they emerge from social, political, and economic structures. These structures shape what data is collected, whose voices are represented, and whose realities are ignored. By examining power, we begin to see how inequality is embedded in datasets, classifications, and algorithms.
 
-* Governments collect data to administer populations.
-* Corporations collect data to generate profit.
-* Researchers collect data to answer particular questions.
+From this awareness comes the commitment to **challenge power**. Data feminism does not stop at critique; it calls for action. This principle encourages us to question dominant systems and practices, and to actively work toward more just and equitable forms of data use. Challenging power involves redesigning data practices so they do not reinforce existing inequalities but instead contribute to social transformation.
 
-Each of these purposes shapes what is measured and what remains invisible.
+A key shift introduced by data feminism is the emphasis on **elevating emotion and embodiment**. Traditional data science often privileges detached, “objective” knowledge, while dismissing feelings and lived experiences. Data feminism challenges this divide by recognising that knowledge is also produced through people’s bodies, emotions, and everyday experiences. These forms of knowing are essential for understanding complex social realities and should be considered valid and valuable.
 
-### 2. Challenging the Myth of Neutrality
+Closely connected is the principle to **rethink binaries and hierarchies**. Many data systems rely on rigid categories—such as gender binaries or hierarchical classifications—that simplify reality but often erase diversity and reinforce oppression. Data feminism asks us to question these structures and to develop more nuanced, inclusive ways of representing identities and experiences.
 
-Traditional approaches to data science often assume that data is objective. Data feminism argues that all data collection involves choices about:
+This leads to the principle of **embracing pluralism**. Data feminism recognises that no single perspective can fully capture reality. Instead, it promotes the integration of multiple ways of knowing, particularly prioritising perspectives that have historically been marginalised. Local, Indigenous, and experiential knowledge are not supplementary—they are essential to building richer, more accurate understandings of the world.
 
-* What to measure.
-* How to categorise people.
-* Which outcomes matter.
+At the same time, data feminism reminds us to **consider context**. Data does not exist independently of the conditions in which it is produced. It is shaped by historical inequalities, cultural assumptions, and institutional practices. Ignoring this context can lead to flawed analysis and harmful conclusions. By situating data within its broader social and political environment, we can conduct more meaningful and ethical work.
 
-These choices inevitably reflect particular values and assumptions.
+Finally, data feminism insists that we **make labour visible**. Behind every dataset, algorithm, or visualisation lies the work of many people—often including those whose contributions are overlooked or undervalued. This principle calls for recognising and valuing this labour, from data collection and cleaning to analysis and interpretation. Making labour visible is essential for ensuring fairness, transparency, and accountability in data practices.
 
-Data is therefore not a mirror of reality but a product of human decisions, priorities, and social contexts. Understanding these choices is essential for identifying bias and exclusion within datasets and data-driven systems.
-
-### 3. Intersectionality
-
-Building on the work of Kimberlé Crenshaw, data feminism emphasises that inequalities are interconnected.
-
-Experiences of discrimination cannot be understood through a single category such as gender alone. Instead, systems of oppression intersect across:
-
-* Gender.
-* Race.
-* Class.
-* Disability.
-* Sexuality.
-* Indigeneity.
-
-This means that data systems must account for multiple and overlapping forms of disadvantage. Data feminism encourages practitioners to move beyond simplistic categories and recognise the complexity of lived experiences.
-
-### 4. Making Invisible Labour Visible
-
-Many forms of labour remain undercounted or invisible in official datasets.
-
-Examples include:
-
-* Care work.
-* Domestic labour.
-* Community organising.
-* Emotional labour.
-
-Because these forms of labour are often unpaid or undervalued, they are frequently excluded from economic and social measurements. Data feminism seeks to recognise, document, and value these contributions as essential forms of social and economic activity.
-
-## Data Feminism in Practice
+Taken together, these principles reposition data science as a **collective, ethical, and justice-oriented practice**. They encourage us not 
 
 Data feminism is not only a critical framework but also a practical approach to designing more equitable data systems.
 
@@ -79,6 +44,36 @@ Examples include:
 * Open data initiatives focused on social justice.
 
 These approaches seek to redistribute power in the production and use of data by involving communities directly affected by data-driven decisions.
+
+```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {
+    'primaryColor': '#FDE2E4',
+    'secondaryColor': '#E2F0CB',
+    'tertiaryColor': '#CDE7F0',
+    'background': '#FFFDF8',
+    'primaryTextColor': '#000000',
+    'secondaryTextColor': '#000000',
+    'tertiaryTextColor': '#000000',
+    'lineColor': '#888888'
+}}}%%
+mindmap
+  root((Data Feminism))
+
+    Power
+      Examine Power
+      Challenge Power
+
+    Knowledge
+      Elevate Emotion
+      Embrace Pluralism
+
+    Structures
+      Rethink Binaries
+      Consider Context
+
+    Justice
+      Make Labour Visible
+```
 
 ### Data Feminism and Artificial Intelligence
 
