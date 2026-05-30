@@ -1,0 +1,130 @@
+# What is Data Feminism?
+
+Data feminism is an approach to data science that examines how power, inequality, and exclusion shape the production and use of data. Drawing on feminist theory, it challenges the assumption that data is objective, neutral, or unbiased.
+
+Developed most prominently by Catherine D'Ignazio and Lauren F. Klein, data feminism argues that data practices reflect social structures and often reproduce existing systems of power.
+
+Rather than simply asking whether data is accurate, data feminism asks:
+
+* Who is collecting the data?
+* Who is represented in the data?
+* Who is missing?
+* Who benefits from data-driven decisions?
+* Whose knowledge counts?
+
+## Key Principles of Data Feminism
+
+### 1. Examining Power
+
+Data feminism places power at the centre of analysis. Data is never collected in a vacuum; it is produced within social systems shaped by political, economic, and cultural forces.
+
+For example:
+
+* Governments collect data to administer populations.
+* Corporations collect data to generate profit.
+* Researchers collect data to answer particular questions.
+
+Each of these purposes shapes what is measured and what remains invisible.
+
+### 2. Challenging the Myth of Neutrality
+
+Traditional approaches to data science often assume that data is objective. Data feminism argues that all data collection involves choices about:
+
+* What to measure.
+* How to categorise people.
+* Which outcomes matter.
+
+These choices inevitably reflect particular values and assumptions.
+
+Data is therefore not a mirror of reality but a product of human decisions, priorities, and social contexts. Understanding these choices is essential for identifying bias and exclusion within datasets and data-driven systems.
+
+### 3. Intersectionality
+
+Building on the work of Kimberlé Crenshaw, data feminism emphasises that inequalities are interconnected.
+
+Experiences of discrimination cannot be understood through a single category such as gender alone. Instead, systems of oppression intersect across:
+
+* Gender.
+* Race.
+* Class.
+* Disability.
+* Sexuality.
+* Indigeneity.
+
+This means that data systems must account for multiple and overlapping forms of disadvantage. Data feminism encourages practitioners to move beyond simplistic categories and recognise the complexity of lived experiences.
+
+### 4. Making Invisible Labour Visible
+
+Many forms of labour remain undercounted or invisible in official datasets.
+
+Examples include:
+
+* Care work.
+* Domestic labour.
+* Community organising.
+* Emotional labour.
+
+Because these forms of labour are often unpaid or undervalued, they are frequently excluded from economic and social measurements. Data feminism seeks to recognise, document, and value these contributions as essential forms of social and economic activity.
+
+## Data Feminism in Practice
+
+Data feminism is not only a critical framework but also a practical approach to designing more equitable data systems.
+
+Examples include:
+
+* Community-led data collection projects.
+* Gender-inclusive health datasets.
+* Participatory research methodologies.
+* Fairness and bias auditing of AI systems.
+* Open data initiatives focused on social justice.
+
+These approaches seek to redistribute power in the production and use of data by involving communities directly affected by data-driven decisions.
+
+### Data Feminism and Artificial Intelligence
+
+Data feminism provides important tools for analysing AI systems and algorithmic decision-making. Because AI models learn from historical data, they can reproduce existing social inequalities if those inequalities are embedded within training datasets.
+
+Examples include:
+
+* Recruitment systems that disadvantage women or minority groups.
+* Facial recognition systems that perform less accurately for certain populations.
+* Healthcare algorithms that overlook the needs of underrepresented groups.
+
+A data feminist approach encourages the development of AI systems that prioritise fairness, transparency, accountability, and inclusion throughout the design process.
+
+## Why Data Feminism Matters
+
+As data increasingly shapes decisions in education, healthcare, employment, finance, and public policy, it becomes essential to examine who benefits from these systems and who may be disadvantaged by them.
+
+Data feminism offers a framework for:
+
+* Identifying hidden biases in data systems.
+* Challenging unequal power relations.
+* Amplifying marginalised voices.
+* Designing more inclusive technologies.
+* Promoting social justice through data practices.
+
+Rather than viewing data as neutral evidence, data feminism encourages critical reflection on how data is produced, interpreted, and applied in society.
+
+## Reflective Questions
+
+1. Whose experiences are missing from this dataset?
+2. What assumptions shaped the data collection process?
+3. How do race, gender, class, and other identities interact within the data?
+4. Does the system challenge or reinforce existing power structures?
+5. Who benefits from the knowledge generated by this data?
+6. How might alternative perspectives change the interpretation of the data?
+
+## Further Reading
+
+### Core Reading
+
+* D'Ignazio, C., & Klein, L. F. (2020). *Data Feminism*. Cambridge, MA: MIT Press.
+
+### Foundational Reading
+
+* Crenshaw, K. (1989). *Demarginalizing the Intersection of Race and Sex: A Black Feminist Critique of Antidiscrimination Doctrine, Feminist Theory and Antiracist Politics*.
+
+### Additional Reading
+
+* Noble, S. U. (2018). *Algorithms of Oppression: How Search Engines Reinforce Racism*. New York: NYU Press.
