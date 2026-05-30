@@ -1,3 +1,19 @@
+## Introduction to Algorithmic Auditing
+
+Algorithmic auditing is the structured interrogation of socio-technical systems to verify that model behaviour, data pipelines, and deployment contexts conform to declared legal, ethical, and performance requirements. It draws on a wide range of interdisciplinary perspectives, including computer science, statistics, law, ethics, and social sciences, to examine how algorithms operate in practice and what impacts they produce in real-world settings.
+
+At its core, algorithmic auditing aims to evaluate whether automated decision-making systems are fair, transparent, accountable, and aligned with societal values. It involves systematic investigation of data inputs, model design, training processes, and outputs, as well as the broader organisational and institutional contexts in which these systems are embedded.
+
+Auditing practices can take different forms, including internal audits conducted by developers or organisations, and external audits carried out by regulators, independent researchers, or civil society groups. These approaches may include technical testing of model behaviour, analysis of datasets for bias or representational issues, and evaluation of governance structures and compliance with regulatory frameworks.
+
+More broadly, algorithmic auditing also engages with questions of power, responsibility, and trust in data-driven systems. It recognises that algorithms are not neutral tools, but sociotechnical systems that reflect and reproduce human decisions, assumptions, and inequalities.
+
+As algorithmic systems increasingly shape decisions in domains such as finance, healthcare, education, and public policy, auditing has become a key mechanism for ensuring accountability and protecting public interest in automated environments.
+
+
+
+# Algorithmic Auditing workflow
+
 ```mermaid
 flowchart TD
 
