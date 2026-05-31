@@ -13,31 +13,74 @@ Rather than simply asking whether data is accurate, data feminism asks:
 * Whose knowledge counts?
 
 ```mermaid
-journey
-    title Data Feminism Process
+flowchart LR
 
-    section Power Awareness
-      Examine Power ★★★★★: 5: Data_Work
-      Challenge Bias ★★★★: 4: Data_Work
-      Intersectionality ★★★★: 4: Data_Work
+%% --- POWER ---
+subgraph P[Power Awareness]
+    A1[Examine Power]
+    A2[Challenge Bias]
+    A3[Intersectionality]
+end
 
-    section Data Practice
-      Collect Data ★★★: 3: Data_Work
-      Analyze Data ★★★: 3: Data_Work
-      Interpret Findings ★★★★: 4: Data_Work
+%% --- DATA PRACTICE ---
+subgraph D[Data Practice]
+    B1[Collect Data]
+    B2[Analyse Data]
+    B3[Interpret Findings]
+end
 
-    section Engagement
-      Community Engagement ★★★★★: 5: Community
-      Contextual Knowledge ★★★★★: 5: Community
+%% --- ENGAGEMENT ---
+subgraph E[Community Engagement]
+    C1[Community Engagement]
+    C2[Contextual Knowledge]
+end
 
-    section Ethics
-      Ethical Reflection ★★★★★: 5: Practitioner
-      Transparency ★★★★: 4: Practitioner
+%% --- ETHICS ---
+subgraph Et[Ethical Practice]
+    D1[Ethical Reflection]
+    D2[Transparency]
+end
 
-    section Impact
-      Communicate Results ★★★★: 4: Public
-      Advocate for Justice ★★★★★: 5: Public
-      Social Change ★★★★★: 5: Society
+%% --- IMPACT ---
+subgraph I[Impact and Action]
+    E1[Communicate Results]
+    E2[Advocate for Justice]
+    E3[Social Change]
+end
+
+%% FLOW
+P --> D --> E --> Et --> I
+
+%% INTERNAL LINKS
+A1 --> A2 --> A3
+B1 --> B2 --> B3
+C1 --> C2
+D1 --> D2
+E1 --> E2 --> E3
+
+%% FEEDBACK LOOPS
+E3 --> A1
+B3 --> D1
+C2 --> A3
+
+%% STYLING (pastel, no yellow, black text)
+style A1 fill:#FFE4E1,color:#000
+style A2 fill:#FFE4E1,color:#000
+style A3 fill:#FFE4E1,color:#000
+
+style B1 fill:#E6F2FF,color:#000
+style B2 fill:#E6F2FF,color:#000
+style B3 fill:#E6F2FF,color:#000
+
+style C1 fill:#E6FFE6,color:#000
+style C2 fill:#E6FFE6,color:#000
+
+style D1 fill:#F0F0F5,color:#000
+style D2 fill:#F0F0F5,color:#000
+
+style E1 fill:#F3E6FF,color:#000
+style E2 fill:#F3E6FF,color:#000
+style E3 fill:#F3E6FF,color:#000
 ```
 
 ## The Seven Principles of Data Feminism
