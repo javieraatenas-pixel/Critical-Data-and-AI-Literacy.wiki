@@ -1,5 +1,8 @@
-# What is Data Feminism?
+> **Note**: Content in this section is adapted from:
+> D’Ignazio, C., & Klein, L. F. (2020). *Data feminism*. Cambridge, MA: MIT Press. https://data-feminism.mitpress.mit.edu/
+>
 
+## Understanding Data Feminism
 Data feminism is an approach to data science that examines how power, inequality, and exclusion shape the production and use of data. Drawing on feminist theory, it challenges the assumption that data is objective, neutral, or unbiased.
 
 Developed most prominently by Catherine D'Ignazio and Lauren F. Klein, data feminism argues that data practices reflect social structures and often reproduce existing systems of power.
