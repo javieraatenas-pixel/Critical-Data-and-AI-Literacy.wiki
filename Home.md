@@ -1,4 +1,4 @@
-In this Wiki, dedicated to support fellow academics and educators, you will find a series of OER to support you and your learners to advance their critical data and IA literacies, with a particular emphasis on both the technical foundations and critical dimensions of working with data and AI systems in contemporary society.
+In this Wiki, dedicated to support fellow academics and educators, as well as librarians and researchers, you will find a series of OER to support you and your learners to advance their critical data and IA literacies, with a particular emphasis on both the technical foundations and critical dimensions of working with data and AI systems in contemporary society.
 
 The OERs are designed to support learners, educators, and researchers in developing a deeper understanding of how data is generated, interpreted, communicated, and governed. It also highlights how AI systems increasingly shape these processes, requiring not only technical competence but also ethical and critical awareness.
 
