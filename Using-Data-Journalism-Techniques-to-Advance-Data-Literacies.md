@@ -31,16 +31,29 @@ At its core, it transforms raw data into meaningful narratives that are accessib
 
 ---
 
-## Core Workflow
+## DJ Workflow
 
 ```mermaid
 flowchart TD
-A[Define Question] --> B[Collect Data]
-B --> C[Clean Data]
-C --> D[Analyse Data]
-D --> E[Interpret Findings]
-E --> F[Visualise]
-F --> G[Tell Story]
+    A["Define Question<br/>Frame the problem"] --> B["Collect Data<br/>Gather relevant datasets"]
+    B --> C["Clean Data<br/>Prepare and structure data"]
+    C --> D["Analyse Data<br/>Explore patterns and trends"]
+    D --> E["Interpret Findings<br/>Develop insights"]
+    E --> F["Visualise<br/>Represent data visually"]
+    F --> G["Tell Story<br/>Communicate findings"]
+
+    %% Soft gradient-inspired pastel styling
+    classDef step1 fill:#F3E5F5,stroke:#CE93D8,color:#000;
+    classDef step2 fill:#E1F5FE,stroke:#81D4FA,color:#000;
+    classDef step3 fill:#E8F5E9,stroke:#A5D6A7,color:#000;
+    classDef step4 fill:#FFF3E0,stroke:#FFCC80,color:#000;
+    classDef step5 fill:#FCE4EC,stroke:#F48FB1,color:#000;
+
+    class A step1;
+    class B,C step2;
+    class D,E step3;
+    class F step4;
+    class G step5;
 ```
 
 ## 4. Step-by-Step Practical Workflow
@@ -123,13 +136,28 @@ A good data story should:
 - Use engaging narratives
 
 ```mermaid
-flowchart TD
+flowchart LR
     A["Define Question<br/>What do you want to investigate?"] --> B["Collect Data<br/>Find relevant, reliable, reusable data"]
     B --> C["Clean & Prepare Data<br/>Fix formats, missing values, structure"]
     C --> D["Analyse Data<br/>Sort, filter, aggregate"]
     D --> E["Enrich Data<br/>Combine datasets, add context"]
     E --> F["Visualise Data<br/>Charts, maps, graphs"]
     F --> G["Tell the Story<br/>Communicate insights clearly"]
+
+    %% Soft pastel progression (left to right gradient feel)
+    classDef step1 fill:#F3E5F5,stroke:#CE93D8,color:#000;
+    classDef step2 fill:#E1F5FE,stroke:#81D4FA,color:#000;
+    classDef step3 fill:#E8F5E9,stroke:#A5D6A7,color:#000;
+    classDef step4 fill:#FFF3E0,stroke:#FFCC80,color:#000;
+    classDef step5 fill:#FCE4EC,stroke:#F48FB1,color:#000;
+
+    class A step1;
+    class B step2;
+    class C step2;
+    class D step3;
+    class E step3;
+    class F step4;
+    class G step5;
 ```
 
 ### Tell the Story and Apply Learning
@@ -183,12 +211,25 @@ Learners connect data to place-based contexts, making learning more relevant and
 
 ```mermaid
 flowchart LR
-Q[Ask Question] --> D[Data Collection]
-D --> P[Preparation]
-P --> A[Analysis]
-A --> C[Critical Interpretation]
-C --> V[Visualisation]
-V --> S[Storytelling]
-S --> R[Reflection & Literacy Development]
+    Q([Ask Question]) --> D[/Data Collection/]
+    D --> P[Preparation]
+    P --> A["(Analysis)"]
+    A --> C{Critical Interpretation}
+    C --> V["[Visualisation]"]
+    V --> S[/Storytelling/]
+    S --> R([Reflection & Literacy Development])
+
+    %% Pastel styling with black text
+    classDef q fill:#F3E5F5,stroke:#CE93D8,color:#000;
+    classDef d fill:#E1F5FE,stroke:#81D4FA,color:#000;
+    classDef p fill:#E8F5E9,stroke:#A5D6A7,color:#000;
+    classDef a fill:#FFF3E0,stroke:#FFCC80,color:#000;
+    classDef c fill:#FCE4EC,stroke:#F48FB1,color:#000;
+
+    class Q,R q;
+    class D,S d;
+    class P p;
+    class A a;
+    class C,V c;
 ```
 
