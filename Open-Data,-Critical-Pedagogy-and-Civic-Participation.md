@@ -64,6 +64,17 @@ flowchart LR
     F --> G[Civic Engagement]
     G --> H[Reflect and Iterate]
     H --> A
+
+    %% Pastel styling with black text
+    classDef pastel fill:#FADADD,stroke:#333,color:#000;
+    classDef pastel2 fill:#D6EAF8,stroke:#333,color:#000;
+    classDef pastel3 fill:#E8DAEF,stroke:#333,color:#000;
+    classDef pastel4 fill:#D5F5E3,stroke:#333,color:#000;
+
+    class A,B pastel;
+    class C,D pastel2;
+    class E,F pastel3;
+    class G,H pastel4;
 ```
 
 ## Critical Inquiry
@@ -81,6 +92,17 @@ flowchart TD
     E --> F[Construct Meaning]
     F --> G[Share Narratives]
     G --> H[Act for Change]
+
+    %% Pastel styling with black text
+    classDef pastel fill:#FADADD,stroke:#333,color:#000;
+    classDef pastel2 fill:#D6EAF8,stroke:#333,color:#000;
+    classDef pastel3 fill:#E8DAEF,stroke:#333,color:#000;
+    classDef pastel4 fill:#D5F5E3,stroke:#333,color:#000;
+
+    class A,B pastel;
+    class C,D pastel2;
+    class E,F pastel3;
+    class G,H pastel4;
 ```
 
 This reflects the importance of addressing what is described as troubled knowledge, defined as:
