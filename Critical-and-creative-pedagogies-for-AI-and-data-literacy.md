@@ -54,6 +54,9 @@ flowchart TD
     H --> I
     I --> J
 
+    %% Cycle loop back
+    J --> A
+
     %% Pastel styling (GitHub-safe)
     style A fill:#FCE4EC,stroke:#333,color:#000
     style B fill:#E3F2FD,stroke:#333,color:#000
