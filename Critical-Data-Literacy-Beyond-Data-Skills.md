@@ -18,6 +18,17 @@ A --> C[Utilitarian]
 
 B --> B1[Rules and duties]
 C --> C1[Consequences and outcomes]
+
+%% Pastel styling with black font
+classDef pastel fill:#f6e7ff,stroke:#c9a0dc,color:#000000;
+classDef pastel2 fill:#e7f4ff,stroke:#9ecae1,color:#000000;
+classDef pastel3 fill:#e8ffe8,stroke:#a1d99b,color:#000000;
+
+class A pastel;
+class B pastel2;
+class C pastel3;
+class B1 pastel2;
+class C1 pastel3;
 ```
 
 ## Data as Privilege
@@ -38,6 +49,20 @@ A --> D[Data Curation]
 A --> E[Data Visualisation]
 A --> F[Data Storytelling]
 A --> G[Data Publication]
+
+%% Pastel styling with black font
+classDef pastel fill:#f6e7ff,stroke:#c9a0dc,color:#000000;
+classDef pastel2 fill:#e7f4ff,stroke:#9ecae1,color:#000000;
+classDef pastel3 fill:#e8ffe8,stroke:#a1d99b,color:#000000;
+classDef pastel4 fill:#fff4e6,stroke:#f7c6a3,color:#000000;
+
+class A pastel;
+class B pastel2;
+class C pastel3;
+class D pastel4;
+class E pastel2;
+class F pastel3;
+class G pastel4;
 ```
 
 Ethics should not be a checklist but embedded across the data lifecycle.
@@ -55,6 +80,20 @@ B -.Ethics.-> C
 C -.Ethics.-> D
 D -.Ethics.-> E
 E -.Ethics.-> F
+
+%% Pastel styling with black font
+classDef pastel fill:#f6e7ff,stroke:#c9a0dc,color:#000000;
+classDef pastel2 fill:#e7f4ff,stroke:#9ecae1,color:#000000;
+classDef pastel3 fill:#e8ffe8,stroke:#a1d99b,color:#000000;
+classDef pastel4 fill:#fff4e6,stroke:#f7c6a3,color:#000000;
+classDef pastel5 fill:#fff0f5,stroke:#f4a6c1,color:#000000;
+
+class A pastel;
+class B pastel2;
+class C pastel3;
+class D pastel4;
+class E pastel5;
+class F pastel;
 ```
 
 ## Problems with Tick-box Ethics
@@ -72,6 +111,20 @@ A --> C[Beneficence & Non-maleficence]
 A --> D[Integrity & Accuracy]
 A --> E[Justice & Fairness]
 A --> F[Trust & Transparency]
+
+%% Pastel styling with black font
+classDef pastel fill:#f6e7ff,stroke:#c9a0dc,color:#000000;
+classDef pastel2 fill:#e7f4ff,stroke:#9ecae1,color:#000000;
+classDef pastel3 fill:#e8ffe8,stroke:#a1d99b,color:#000000;
+classDef pastel4 fill:#fff4e6,stroke:#f7c6a3,color:#000000;
+classDef pastel5 fill:#fff0f5,stroke:#f4a6c1,color:#000000;
+
+class A pastel;
+class B pastel2;
+class C pastel3;
+class D pastel4;
+class E pastel5;
+class F pastel;
 ```
 
 ## Why Data Ethics Matters
@@ -82,13 +135,27 @@ A --> F[Trust & Transparency]
 
 ```mermaid
 graph TD
-A[Why Ethics?] --> B[Moral]
+A["Why Ethics?"] --> B[Moral]
 A --> C[Instrumental]
 A --> D[Pragmatic]
 
 B --> B1[Responsibility to participants]
 C --> C1[Risk management]
 D --> D1[Reflective research design]
+
+%% Pastel styling with black font
+classDef pastel fill:#f6e7ff,stroke:#c9a0dc,color:#000000;
+classDef pastel2 fill:#e7f4ff,stroke:#9ecae1,color:#000000;
+classDef pastel3 fill:#e8ffe8,stroke:#a1d99b,color:#000000;
+classDef pastel4 fill:#fff4e6,stroke:#f7c6a3,color:#000000;
+
+class A pastel;
+class B pastel2;
+class C pastel3;
+class D pastel4;
+class B1 pastel2;
+class C1 pastel3;
+class D1 pastel4;
 ```
 
 ## Key Questions
@@ -121,4 +188,4 @@ Analysis
 Communication
 
 - Is data misrepresented?
-- Are results shared appropiately?
+- Are results shared appropriately?
