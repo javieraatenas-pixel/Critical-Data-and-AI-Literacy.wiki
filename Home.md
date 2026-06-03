@@ -6,6 +6,8 @@ Rather than treating data as neutral or purely technical, these OERs positions d
 
 Across its sections, the OERs integrates foundational concepts (such as types of data, research design, and the data lifecycle), applied practices (such as data storytelling and data journalism), and critical frameworks (including data justice, critical data literacy, and AI ethics) to support the development of responsible, informed, and reflective engagement with data and AI.
 
+*Note that otherwise stated, all the content in this Wiki has been adapted from presentations, research papers and outcomes or research projects and every element is licensed as CC-BY-NC*
+
 ```mermaid
 flowchart TD
 
