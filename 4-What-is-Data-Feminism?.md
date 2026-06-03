@@ -3,7 +3,10 @@
 >
 
 ## Understanding Data Feminism
-Data feminism is an approach to data science that examines how power, inequality, and exclusion shape the production and use of data. Drawing on feminist theory, it challenges the assumption that data is objective, neutral, or unbiased.
+
+Data feminism is an approach to data science that examines how power operates in data collection, analysis, and interpretation. Rooted in feminist theory, it challenges traditional, often biased, data practices by emphasising intersectionality, inclusivity, and social justice. By recognising that data is not neutral, data feminism seeks to uncover and address the systemic inequalities embedded in data-driven decision-making. This approach advocates for ethical data practices that amplify marginalised voices and ensure that data is used for collective good rather than reinforcing existing power imbalances.
+
+A key principle of data feminism is questioning who has control over data and whose stories are being told. Many datasets historically overlook or misrepresent marginalised communities, leading to biased algorithms and discriminatory policies. For example, predictive policing algorithms have been shown to disproportionately target Black and Brown communities due to biased historical crime data. Data feminism calls for participatory approaches where affected communities have a say in how their data is collected and used. This helps shift power dynamics and promotes equity in data science.
 
 Developed most prominently by Catherine D'Ignazio and Lauren F. Klein, data feminism argues that data practices reflect social structures and often reproduce existing systems of power.
 
