@@ -1,4 +1,4 @@
-> > **Note:** This content has been adapted from:
+> **Note:** This content has been adapted from:
 > Atenas, J., Havemann, L., & Nerantzi, C. (2025). *Critical and creative pedagogies for artificial intelligence and data literacy: an epistemic data justice approach for academic practice.*  
 > Research in Learning Technology, 32.  
 > Available at: https://journal.alt.ac.uk/index.php/rlt/article/view/3296/3175  
@@ -32,15 +32,39 @@ To advance critical data and AI literacies through data justice includes acknowl
 
 ```mermaid
 flowchart TD
-    A[Start: Define learning goals] --> B[Review existing curriculum]
-    B --> C[Identify AI & data gaps]
-    C --> D[Apply data justice principles]
-    D --> E[Design critical & creative activities]
-    E --> F[Embed co-creation with students]
-    F --> G[Develop authentic assessments]
-    G --> H[Implement in open/participatory ways]
-    H --> I[Evaluate with students]
-    I --> J[Iterate and redesign]
+
+    A([Start: Define learning goals])
+    B([Review existing curriculum])
+    C{Identify AI and data gaps}
+    D{Apply data justice principles}
+    E([Design critical and creative activities])
+    F([Embed co-creation with students])
+    G([Develop authentic assessments])
+    H([Implement in open and participatory ways])
+    I{Evaluate with students}
+    J([Iterate and redesign])
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+    G --> H
+    H --> I
+    I --> J
+
+    %% Pastel styling (GitHub-safe)
+    style A fill:#FCE4EC,stroke:#333,color:#000
+    style B fill:#E3F2FD,stroke:#333,color:#000
+    style C fill:#E8F5E9,stroke:#333,color:#000
+    style D fill:#E8F5E9,stroke:#333,color:#000
+    style E fill:#FFF3E0,stroke:#333,color:#000
+    style F fill:#F3E5F5,stroke:#333,color:#000
+    style G fill:#E3F2FD,stroke:#333,color:#000
+    style H fill:#E3F2FD,stroke:#333,color:#000
+    style I fill:#E8F5E9,stroke:#333,color:#000
+    style J fill:#E0F7FA,stroke:#333,color:#000
 ```
 
 ## What this looks like in teaching (narrative)
@@ -58,12 +82,30 @@ This moment becomes the foundation for critical AI literacy, rather than an add-
 
 ```mermaid
 flowchart LR
-    A[Choose topic] --> B[Select AI/data tool]
-    B --> C[Design critical task]
-    C --> D[Add creative component]
-    D --> E[Embed reflection]
-    E --> F[Include co-design element]
-    F --> G[Align with assessment]
+
+    A([Choose topic])
+    B([Select AI or data tool])
+    C{Design critical task}
+    D([Add creative component])
+    E{Embed reflection}
+    F([Include co-design element])
+    G([Align with assessment])
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+
+    %% Pastel styling
+    style A fill:#FCE4EC,stroke:#333,color:#000
+    style B fill:#E3F2FD,stroke:#333,color:#000
+    style C fill:#E8F5E9,stroke:#333,color:#000
+    style D fill:#FFF3E0,stroke:#333,color:#000
+    style E fill:#E8F5E9,stroke:#333,color:#000
+    style F fill:#F3E5F5,stroke:#333,color:#000
+    style G fill:#E0F7FA,stroke:#333,color:#000
 ```
 
 In this sense Creative pedagogies can help us embrace imaginative and resilient curricula, which will provide a much-needed social playground, time and space, and bring diverse ideas and perspectives together and nurture risk taking, whilst feeling vulnerable and unsettled, making mistakes and learning from these with others in a learning community within accountable spaces (Ahenkorah, [2020](https://journal.alt.ac.uk/index.php/rlt/article/download/3296/3175?inline=1#CIT0003_3296); hooks, [1994](https://journal.alt.ac.uk/index.php/rlt/article/download/3296/3175?inline=1#CIT0040_3296); Jackson et al., [2006](https://journal.alt.ac.uk/index.php/rlt/article/download/3296/3175?inline=1#CIT0042_3296); Naidu, [2021](https://journal.alt.ac.uk/index.php/rlt/article/download/3296/3175?inline=1#CIT0061_3296); Nussbaum, [2013](https://journal.alt.ac.uk/index.php/rlt/article/download/3296/3175?inline=1#CIT0064_3296); Suoranta et al., [2021](https://journal.alt.ac.uk/index.php/rlt/article/download/3296/3175?inline=1#CIT0075_3296); Zembylas, [2023](https://journal.alt.ac.uk/index.php/rlt/article/download/3296/3175?inline=1#CIT0086_3296)).
@@ -98,14 +140,34 @@ An educator replaces a traditional essay with a portfolio-based assessment:
 ## Assessment Design Flowchart
 
 ```mermaid
-flowchart TD
-    A[Define learning outcomes] --> B[Include critical AI literacy]
-    B --> C[Select authentic tasks]
-    C --> D[Integrate reflection]
-    D --> E[Allow creative outputs]
-    E --> F[Embed ethical analysis]
-    F --> G[Co-create criteria with students]
-    G --> H[Provide iterative feedback]
+flowchart LR
+
+    A([Define learning outcomes])
+    B([Include critical AI literacy])
+    C([Select authentic tasks])
+    D{Integrate reflection}
+    E([Allow creative outputs])
+    F{Embed ethical analysis}
+    G([Co-create criteria with students])
+    H([Provide iterative feedback])
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+    G --> H
+
+    %% Pastel styling
+    style A fill:#FCE4EC,stroke:#333,color:#000
+    style B fill:#E3F2FD,stroke:#333,color:#000
+    style C fill:#E3F2FD,stroke:#333,color:#000
+    style D fill:#E8F5E9,stroke:#333,color:#000
+    style E fill:#FFF3E0,stroke:#333,color:#000
+    style F fill:#E8F5E9,stroke:#333,color:#000
+    style G fill:#F3E5F5,stroke:#333,color:#000
+    style H fill:#E0F7FA,stroke:#333,color:#000
 ```
 
 D’Ignazio and Klein ([2020](https://journal.alt.ac.uk/index.php/rlt/article/download/3296/3175?inline=1#CIT0027_3296)) argue that data justice is vital for correcting power imbalances in AI development and deployment, advocating for the active involvement of marginalised communities in shaping data-driven systems. Similarly, Milan and Van Der Velden ([2016](https://journal.alt.ac.uk/index.php/rlt/article/download/3296/3175?inline=1#CIT0060_3296)), Noble ([2020](https://journal.alt.ac.uk/index.php/rlt/article/download/3296/3175?inline=1#CIT0063_3296)) and Dencik et al. ([2016](https://journal.alt.ac.uk/index.php/rlt/article/download/3296/3175?inline=1#CIT0024_3296)) highlight the need to address power disparities within the data ecosystem and ensure the participation of marginalised groups in decision-making processes. They call for a more democratic approach to data governance in HE to avoid perpetuating racial and gender inequalities. By embedding principles of data justice into creative and critical practices in learning, teaching and research, HE can contribute to mitigating biases in data collection and analysis, advancing the principles of redistribution and recognition, and addressing social inequalities related to race, gender and class.
