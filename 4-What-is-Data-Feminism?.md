@@ -107,9 +107,18 @@ At the same time, data feminism reminds us to **consider context**. Data does no
 
 Finally, data feminism insists that we **make labour visible**. Behind every dataset, algorithm, or visualisation lies the work of many people—often including those whose contributions are overlooked or undervalued. This principle calls for recognising and valuing this labour, from data collection and cleaning to analysis and interpretation. Making labour visible is essential for ensuring fairness, transparency, and accountability in data practices.
 
-Taken together, these principles reposition data science as a **collective, ethical, and justice-oriented practice**. They encourage us not 
+### Data Feminism Principles
 
-Data feminism is not only a critical framework but also a practical approach to designing more equitable data systems.
+Seven principles ([D’Ignazio & Klein, 2020](https://mitpressonpubpub.mitpress.mit.edu/data-feminism)) for addressing power dynamics:
+
+- **Examine power** – Understand who controls discourse, issues, and decisions.  
+- **Challenge power** – Develop personal and collective agency to improve social problems.  
+- **Elevate emotion and embodiment** – Consider lived experiences and emotions beyond raw data.  
+- **Rethink binaries and hierarchies** – Avoid clustering that perpetuates oppression.  
+- **Embrace pluralism** – Use diverse perspectives, prioritising underrepresented voices.  
+- **Consider context** – Recognise that data are socially situated and biased.  
+- **Make labour visible** – Understand the work, politics, and ethics behind data projects.
+
 
 Examples include:
 
@@ -192,10 +201,6 @@ Rather than viewing data as neutral evidence, data feminism encourages critical 
 
 * D'Ignazio, C., & Klein, L. F. (2020). *Data Feminism*. Cambridge, MA: MIT Press.
 
-### Foundational Reading
-
 * Crenshaw, K. (1989). *Demarginalizing the Intersection of Race and Sex: A Black Feminist Critique of Antidiscrimination Doctrine, Feminist Theory and Antiracist Politics*.
-
-### Additional Reading
 
 * Noble, S. U. (2018). *Algorithms of Oppression: How Search Engines Reinforce Racism*. New York: NYU Press.
