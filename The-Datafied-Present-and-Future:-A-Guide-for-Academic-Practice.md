@@ -26,6 +26,49 @@ Academic implications
 - Highlight how data classifications impact lived realities
 - Explore how data infrastructures reinforce structural inequalities
 
+```mermaid
+flowchart TD
+    A["Human Activity<br/>Social, economic, educational"] --> B[Data Generation]
+    B --> C[Data Collection & Storage]
+    C --> D["Data Infrastructures<br/>Platforms, institutions"]
+    D --> E[Analysis & AI Systems]
+    E --> F[Inference & Prediction]
+
+    F --> G1[Behavioural Influence]
+    F --> G2[Decision-Making Systems]
+    F --> G3[Classification & Profiling]
+
+    G1 --> H[Individual Behaviour Changes]
+    G2 --> H
+    G3 --> H
+
+    H --> I["Feedback Loop<br/>New Data Generated"]
+    I --> B
+
+    %% Inequality & Risk layer
+    E --> J[Bias & Opacity]
+    J --> K[Social Inequality]
+
+    K --> L1[Racism]
+    K --> L2[Gender Bias]
+    K --> L3[Socioeconomic Inequality]
+
+    %% Governance
+    E --> M[Ethics & Regulation]
+    M --> N[Data Protection & AI Governance]
+
+    %% Styling (pastel + black text)
+    classDef pastel fill:#f5e6ff,stroke:#555,color:#000;
+    classDef pastel2 fill:#e6f7ff,stroke:#555,color:#000;
+    classDef pastel3 fill:#e8ffe6,stroke:#555,color:#000;
+
+    class A,B,C,D pastel;
+    class E,F,G1,G2,G3 pastel2;
+    class H,I pastel3;
+    class J,K,L1,L2,L3 pastel;
+    class M,N pastel2;
+```
+
 ## Teaching Data Ethics
 
 Data ethics provides a foundation for understanding the moral dimensions of data practices. It frames decisions about what should be collected, how it should be used, and whose interests it serves. Ethics must be understood not as a compliance exercise, but as a critical and reflexive practice embedded throughout the data lifecycle
@@ -76,6 +119,59 @@ To teach AI critically is therefore to move beyond understanding how systems fun
 Within this landscape, education has a crucial role in fostering data agency. Learners must not remain passive subjects of data systems; rather, they should be supported to become informed and critical participants who can understand, question, and challenge how data is used. This shift from passivity to agency is fundamental to democratic participation in a data-driven society.
 Finally, these aims cannot be achieved through isolated teaching efforts. Data literacy, ethical reasoning, and critical AI understanding must be embedded across the curriculum, integrating interdisciplinary perspectives and aligning with broader digital competence frameworks. In doing so, education can become transformative—equipping students not only with knowledge, but with the capacity to engage critically, act responsibly, and advocate for more just and equitable data practices.
 
+```mermaid
+flowchart TD
+    A[Teaching AI & Data] --> B[Technical Understanding]
+    A --> C[Critical Engagement]
+    A --> D[Ethical Reflection]
+
+    C --> E[Examine Bias in Data]
+    C --> F[Analyse Social Impact]
+    C --> G[Interrogate Power Structures]
+
+    D --> H[Data Ethics]
+    D --> I[AI Ethics Principles]
+    D --> J[Privacy & Rights]
+
+    E --> K[Data Inequality Awareness]
+    F --> K
+    G --> K
+
+    K --> L1[Racism & Bias]
+    K --> L2[Gender Inequality]
+    K --> L3[Socioeconomic Discrimination]
+    K --> L4[Surveillance & Manipulation]
+
+    K --> M[Critical Consciousness]
+
+    M --> N[Data Agency]
+
+    N --> O1[Understand Data Use]
+    N --> O2[Make Informed Choices]
+    N --> O3[Challenge Systems]
+
+    N --> P[Active Data Citizenship]
+
+    P --> Q1[Participate in Democracy]
+    P --> Q2[Advocate for Justice]
+    P --> Q3[Reshape Data Practices]
+
+    %% Curriculum integration
+    A --> R[Embedded Across Curriculum]
+    R --> S[Interdisciplinary Teaching]
+    R --> T[Ethics in Assessment]
+    R --> U[Digital Competence Frameworks]
+
+    %% Styling (pastel + black text)
+    classDef pastel fill:#fff0f5,stroke:#555,color:#000;
+    classDef pastel2 fill:#e6f7ff,stroke:#555,color:#000;
+    classDef pastel3 fill:#f0fff0,stroke:#555,color:#000;
+
+    class A,R,S,T,U pastel;
+    class B,C,D,E,F,G pastel2;
+    class H,I,J,K,L1,L2,L3,L4 pastel;
+    class M,N,O1,O2,O3,P,Q1,Q2,Q3 pastel3;
+```
 
 To support this integrated approach, teaching should focus on:
 
