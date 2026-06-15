@@ -46,19 +46,6 @@ The EU Digital Education Action Plan 2021–2027 ([EU DEAP](https://ec.europa.eu
 Atenas, Timmermann, and Havemann (2020)
 
 
-## Data Feminism Principles
-
-Seven principles ([D’Ignazio & Klein, 2020](https://mitpressonpubpub.mitpress.mit.edu/data-feminism)) for addressing power dynamics:
-
-- **Examine power** – Understand who controls discourse, issues, and decisions.  
-- **Challenge power** – Develop personal and collective agency to improve social problems.  
-- **Elevate emotion and embodiment** – Consider lived experiences and emotions beyond raw data.  
-- **Rethink binaries and hierarchies** – Avoid clustering that perpetuates oppression.  
-- **Embrace pluralism** – Use diverse perspectives, prioritising underrepresented voices.  
-- **Consider context** – Recognise that data are socially situated and biased.  
-- **Make labour visible** – Understand the work, politics, and ethics behind data projects.
-
-
 ## Examining the Ethics of Data
 
 Students must learn how data are constructed and operationalised, including historical biases and cultural prejudices.  
