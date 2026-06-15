@@ -91,6 +91,16 @@ style E3 fill:#F3E6FF,color:#000
 
 ## The Seven Principles of Data Feminism
 
+Seven principles D’Ignazio & Klein ([2020](https://mitpressonpubpub.mitpress.mit.edu/data-feminism)) for addressing power dynamics:
+
+- **Examine power** – Understand who controls discourse, issues, and decisions.  
+- **Challenge power** – Develop personal and collective agency to improve social problems.  
+- **Elevate emotion and embodiment** – Consider lived experiences and emotions beyond raw data.  
+- **Rethink binaries and hierarchies** – Avoid clustering that perpetuates oppression.  
+- **Embrace pluralism** – Use diverse perspectives, prioritising underrepresented voices.  
+- **Consider context** – Recognise that data are socially situated and biased.  
+- **Make labour visible** – Understand the work, politics, and ethics behind data projects.
+
 Data feminism offers a way of thinking about data that is deeply grounded in questions of **power, justice, and lived experience**. Rather than treating data as neutral or purely technical, it invites us to engage critically with how data is produced, interpreted, and used in the world.
 
 At its foundation is the principle to **examine power**. This means recognising that data systems are never created in isolation—they emerge from social, political, and economic structures. These structures shape what data is collected, whose voices are represented, and whose realities are ignored. By examining power, we begin to see how inequality is embedded in datasets, classifications, and algorithms.
@@ -106,19 +116,6 @@ This leads to the principle of **embracing pluralism**. Data feminism recognises
 At the same time, data feminism reminds us to **consider context**. Data does not exist independently of the conditions in which it is produced. It is shaped by historical inequalities, cultural assumptions, and institutional practices. Ignoring this context can lead to flawed analysis and harmful conclusions. By situating data within its broader social and political environment, we can conduct more meaningful and ethical work.
 
 Finally, data feminism insists that we **make labour visible**. Behind every dataset, algorithm, or visualisation lies the work of many people—often including those whose contributions are overlooked or undervalued. This principle calls for recognising and valuing this labour, from data collection and cleaning to analysis and interpretation. Making labour visible is essential for ensuring fairness, transparency, and accountability in data practices.
-
-### Data Feminism Principles
-
-Seven principles ([D’Ignazio & Klein, 2020](https://mitpressonpubpub.mitpress.mit.edu/data-feminism)) for addressing power dynamics:
-
-- **Examine power** – Understand who controls discourse, issues, and decisions.  
-- **Challenge power** – Develop personal and collective agency to improve social problems.  
-- **Elevate emotion and embodiment** – Consider lived experiences and emotions beyond raw data.  
-- **Rethink binaries and hierarchies** – Avoid clustering that perpetuates oppression.  
-- **Embrace pluralism** – Use diverse perspectives, prioritising underrepresented voices.  
-- **Consider context** – Recognise that data are socially situated and biased.  
-- **Make labour visible** – Understand the work, politics, and ethics behind data projects.
-
 
 Examples include:
 
