@@ -9,82 +9,48 @@ Across its sections, the OERs integrates foundational concepts (such as types of
 *Note that otherwise stated, all the content in this Wiki has been adapted from presentations, research papers and outcomes or research projects and every element is licensed as CC-BY-NC*
 
 ```mermaid
+%%{init: {
+  "theme": "base",
+  "themeVariables": {
+    "fontSize": "22px",
+    "fontFamily": "Arial, sans-serif",
+    "primaryTextColor": "#000000"
+  }
+}}%%
+
 flowchart TD
 
-A[OER: Data, AI &amp; Citizenship Literacy]
+    A["Data Literacy & AI Literacy"]
+    B["Data Foundations"]
+    C["Analysis & Visualisation"]
+    D["AI Literacy"]
+    E["Ethics & Governance"]
+    F["Data Justice"]
+    G["Open Practices"]
+    H["Applied Practice"]
+    A --> B
+    A --> C
+    A --> D
+    A --> E
+    A --> F
+    A --> G
+    A --> H
 
-B[Literacies]
-B1[Data Literacy]
-B2[AI Literacy]
-B3[Citizenship Literacy]
+    %% Key interconnections (minimal)
+    B --> C
+    C --> H
+    D --> E
+    D --> F
+    F --> H
+    G --> H
 
-C[Critical Issues]
-C1[Bias &amp; Discrimination]
-C2[Surveillance &amp; Privacy]
-C3[Power &amp; Inequality]
+    %% Soft pastel styles
+    style A fill:#f7d6e0,stroke:#333,color:#000
 
-D[Ethics Principles]
-D1[Fairness]
-D2[Do No Harm]
-D3[Privacy]
-D4[Autonomy]
-
-E[Learning Practices]
-E1[Critical Pedagogy]
-E2[Research-based Learning]
-
-F[Outcome]
-F1[Responsible &amp; Critical Citizens]
-
-A --> B
-B --> B1
-B --> B2
-B --> B3
-
-B --> C
-C --> C1
-C --> C2
-C --> C3
-
-C --> D
-D --> D1
-D --> D2
-D --> D3
-D --> D4
-
-D --> E
-E --> E1
-E --> E2
-
-E --> F
-
-%% Pastel styles
-classDef pink fill:#FFD6E8,stroke:#333,color:#000;
-classDef blue fill:#E0F7FA,stroke:#333,color:#000;
-classDef purple fill:#E6E6FA,stroke:#333,color:#000;
-classDef yellow fill:#FFF4CC,stroke:#333,color:#000;
-
-class A pink;
-
-class B blue;
-class B1 blue;
-class B2 blue;
-class B3 blue;
-
-class C purple;
-class C1 purple;
-class C2 purple;
-class C3 purple;
-
-class D yellow;
-class D1 yellow;
-class D2 yellow;
-class D3 yellow;
-class D4 yellow;
-
-class E blue;
-class E1 blue;
-class E2 blue;
-
-class F pink;
-class F1 pink;
+    style B fill:#d0e6f6,stroke:#333,color:#000
+    style C fill:#d0f0e0,stroke:#333,color:#000
+    style D fill:#fce1b4,stroke:#333,color:#000
+    style E fill:#e4c1f9,stroke:#333,color:#000
+    style F fill:#ffd6a5,stroke:#333,color:#000
+    style G fill:#caffbf,stroke:#333,color:#000
+    style H fill:#bde0fe,stroke:#333,color:#000
