@@ -12,7 +12,7 @@ Across its sections, the OERs integrates foundational concepts (such as types of
 %%{init: {
   "theme": "base",
   "themeVariables": {
-    "fontSize": "22px",
+    "fontSize": "16px",
     "fontFamily": "Arial, sans-serif",
     "primaryTextColor": "#000000"
   }
@@ -54,3 +54,85 @@ flowchart TD
     style F fill:#ffd6a5,stroke:#333,color:#000
     style G fill:#caffbf,stroke:#333,color:#000
     style H fill:#bde0fe,stroke:#333,color:#000
+```
+
+# Using and Sharing These Resources in LibGuides and Online Learning Environments
+These resources can be easily integrated into LibGuides, OLEs, and course websites to support teaching and learning.
+
+# Embedding in LibGuides and VLEs
+- Direct linking: Add links to specific sections of the resource (e.g. wiki pages) within guidance or reading lists.
+- Embedding content: Where supported, embed diagrams (e.g. Mermaid, images) or copy key sections with attribution.
+- Modular use: Break content into smaller learning units (e.g. workflows, principles, checklists) for reuse across modules.
+- Interactive use: Pair resources with activities such as reflection prompts, discussions, or practical exercises.
+- Accessibility: Ensure all embedded content includes alt text, clear structure, and readable formatting.
+
+# Adapting for Teaching
+- Align resources with learning outcomes (e.g. open research practices, reproducibility, data management).
+- Use diagrams and workflows as visual teaching aids in lectures or workshops.
+- Incorporate resources into formative or summative assessments (e.g. students applying open practices).
+
+# Transfer the content into your GitHub
+
+This guide shows how to transfer all content from:
+
+- https://github.com/javieraatenas-pixel/testOSC/wiki  
+
+to another GitHub repository wiki in one continuous workflow.
+
+
+### Full Migration Workflow (Step-by-Step)
+
+#### 1. Clone the source wiki locally
+
+```bash
+git clone https://github.com/javieraatenas-pixel/testOSC.wiki.git
+cd testOSC.wiki
+```
+
+#### 2. Connect the destination wiki
+
+Replace `USERNAME` and `TARGET-REPO` with your repository details:
+
+```bash
+git remote add destination https://github.com/USERNAME/TARGET-REPO.wiki.git
+```
+
+#### 3. Push all wiki content to the new repository
+
+```bash
+git push destination --all
+```
+
+#### Result
+
+Your new wiki will now include:
+- All pages (`.md` files)
+- Navigation files (`_Sidebar.md`, `_Footer.md`)
+- Folder structure and organisation
+
+
+#### 4. Verify the migration
+
+- Go to your **target repository**
+- Click the **Wiki** tab
+- Check that:
+  - Pages load correctly
+  - Links work
+  - Sidebar navigation appears as expected
+
+
+
+## Final Checks After Migration
+
+- ✅ Test internal links between pages  
+- ✅ Update any broken image/file links  
+- ✅ Review `_Sidebar.md` for navigation  
+- ✅ Ensure page names are consistent  
+
+## Tip
+
+GitHub wikis are just Git repositories, so this method works for:
+- Backups
+- Duplication
+- Reorganising teaching materials
+- Sharing content across projects
