@@ -9,7 +9,7 @@ Across its sections, the OERs integrates foundational concepts (such as types of
 *Note that otherwise stated, all the content in this Wiki has been adapted from presentations, research papers and outcomes or research projects and every element is licensed as CC-BY except otherwise stated* 
 
 Please cite the wiki as 
-Atenas, J. (2026). *Data literacy & AI wiki*. GitHub. https://github.com/javieraatenas-pixel/data_literacy_AI/wiki
+Atenas, J. (2026). *Critical Data and AI literacy: OERs wiki*. GitHub. https://github.com/javieraatenas-pixel/data_literacy_AI/wiki
 
 ```mermaid
 %%{init: {
